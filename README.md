@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@15.1.0/assets/svg/1f47e.svg" width="120" alt="👾" />
+  <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f47e.png?v8" width="120" alt="👾" />
   <h1>Garry</h1>
   <p><em>Garry loves trains. Don't be like Garry!</em></p>
 </div>
