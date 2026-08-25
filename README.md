@@ -1,10 +1,10 @@
-# Garry
-
-![Avatar](https://img.shields.io/badge/avatar-%F0%9F%91%BE-purple)
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@15.1.0/assets/svg/1f47e.svg" width="120" alt="👾" />
+  <h1>Garry</h1>
+  <p><em>Garry loves trains. Don't be like Garry!</em></p>
+</div>
 
 **Garry** is a customizable local AI assistant for [Jan.ai](https://jan.ai) that shapes model behavior through system-level instructions and configurable generation parameters.
-
-> Garry loves trains. Don't be like Garry!
 
 ---
 
